@@ -1261,3 +1261,63 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* Professional experience: one employer, multiple commercial projects */
+.experience-card {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    box-shadow: var(--shadow-md);
+}
+.experience-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: .75rem 1.5rem;
+}
+.experience-header .timeline-company { margin-bottom: .75rem; }
+.experience-period {
+    color: var(--text-secondary);
+    font-size: .9rem;
+    font-weight: 500;
+}
+.experience-project {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+.experience-project h4 {
+    font-size: 1.35rem;
+    color: var(--text-primary);
+}
+.experience-project-subtitle {
+    font-weight: 600;
+    margin: .15rem 0 .75rem;
+}
+.experience-project h5 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin: 1rem 0 .5rem;
+}
+.experience-contributions {
+    padding-left: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+.experience-contributions li { margin-bottom: .6rem; }
+.experience-contributions strong { color: var(--text-primary); }
+.experience-project .project-tech { margin-bottom: 0; }
+.secondary-projects-title {
+    margin: 2.5rem 0 1.25rem;
+    color: var(--text-primary);
+    font-size: 1.35rem;
+}
+@media (max-width: 480px) {
+    .projects-grid, .tech-categories { grid-template-columns: minmax(0, 1fr); }
+    .experience-header { flex-direction: column; }
+}
